@@ -1,0 +1,1238 @@
+[
+ {
+  "card_id": "K00001",
+  "customer_id": "C0001",
+  "credit_limit": 2400.0,
+  "current_balance": 468.05
+ },
+ {
+  "card_id": "K00002",
+  "customer_id": "C0003",
+  "credit_limit": 11200.0,
+  "current_balance": 1946.11
+ },
+ {
+  "card_id": "K00003",
+  "customer_id": "C0007",
+  "credit_limit": 4000.0,
+  "current_balance": 793.9
+ },
+ {
+  "card_id": "K00004",
+  "customer_id": "C0010",
+  "credit_limit": 10800.0,
+  "current_balance": 759.15
+ },
+ {
+  "card_id": "K00005",
+  "customer_id": "C0011",
+  "credit_limit": 2700.0,
+  "current_balance": 1646.52
+ },
+ {
+  "card_id": "K00006",
+  "customer_id": "C0012",
+  "credit_limit": 19000.0,
+  "current_balance": 6696.68
+ },
+ {
+  "card_id": "K00007",
+  "customer_id": "C0014",
+  "credit_limit": 8100.0,
+  "current_balance": 4875.13
+ },
+ {
+  "card_id": "K00008",
+  "customer_id": "C0015",
+  "credit_limit": 12300.0,
+  "current_balance": 6363.16
+ },
+ {
+  "card_id": "K00009",
+  "customer_id": "C0017",
+  "credit_limit": 42100.0,
+  "current_balance": 14731.22
+ },
+ {
+  "card_id": "K00010",
+  "customer_id": "C0019",
+  "credit_limit": 17300.0,
+  "current_balance": 5019.49
+ },
+ {
+  "card_id": "K00011",
+  "customer_id": "C0020",
+  "credit_limit": 16800.0,
+  "current_balance": 7934.2
+ },
+ {
+  "card_id": "K00012",
+  "customer_id": "C0021",
+  "credit_limit": 4100.0,
+  "current_balance": 238.07
+ },
+ {
+  "card_id": "K00013",
+  "customer_id": "C0022",
+  "credit_limit": 7400.0,
+  "current_balance": 3484.59
+ },
+ {
+  "card_id": "K00014",
+  "customer_id": "C0023",
+  "credit_limit": 28400.0,
+  "current_balance": 15128.44
+ },
+ {
+  "card_id": "K00015",
+  "customer_id": "C0024",
+  "credit_limit": 3400.0,
+  "current_balance": 947.54
+ },
+ {
+  "card_id": "K00016",
+  "customer_id": "C0025",
+  "credit_limit": 25400.0,
+  "current_balance": 9495.38
+ },
+ {
+  "card_id": "K00017",
+  "customer_id": "C0027",
+  "credit_limit": 18900.0,
+  "current_balance": 5514.26
+ },
+ {
+  "card_id": "K00018",
+  "customer_id": "C0028",
+  "credit_limit": 34300.0,
+  "current_balance": 6057.3
+ },
+ {
+  "card_id": "K00019",
+  "customer_id": "C0029",
+  "credit_limit": 12500.0,
+  "current_balance": 5345.2
+ },
+ {
+  "card_id": "K00020",
+  "customer_id": "C0032",
+  "credit_limit": 4600.0,
+  "current_balance": 1551.84
+ },
+ {
+  "card_id": "K00021",
+  "customer_id": "C0033",
+  "credit_limit": 4400.0,
+  "current_balance": 1049.75
+ },
+ {
+  "card_id": "K00022",
+  "customer_id": "C0034",
+  "credit_limit": 17500.0,
+  "current_balance": 8127.94
+ },
+ {
+  "card_id": "K00023",
+  "customer_id": "C0036",
+  "credit_limit": 6500.0,
+  "current_balance": 693.07
+ },
+ {
+  "card_id": "K00024",
+  "customer_id": "C0037",
+  "credit_limit": 8300.0,
+  "current_balance": 1934.67
+ },
+ {
+  "card_id": "K00025",
+  "customer_id": "C0040",
+  "credit_limit": 11500.0,
+  "current_balance": 5332.01
+ },
+ {
+  "card_id": "K00026",
+  "customer_id": "C0041",
+  "credit_limit": 15600.0,
+  "current_balance": 2129.68
+ },
+ {
+  "card_id": "K00027",
+  "customer_id": "C0042",
+  "credit_limit": 22400.0,
+  "current_balance": 3237.64
+ },
+ {
+  "card_id": "K00028",
+  "customer_id": "C0044",
+  "credit_limit": 10900.0,
+  "current_balance": 2422.13
+ },
+ {
+  "card_id": "K00029",
+  "customer_id": "C0045",
+  "credit_limit": 25300.0,
+  "current_balance": 10757.2
+ },
+ {
+  "card_id": "K00030",
+  "customer_id": "C0046",
+  "credit_limit": 14400.0,
+  "current_balance": 3578.53
+ },
+ {
+  "card_id": "K00031",
+  "customer_id": "C0048",
+  "credit_limit": 10400.0,
+  "current_balance": 1453.14
+ },
+ {
+  "card_id": "K00032",
+  "customer_id": "C0049",
+  "credit_limit": 20800.0,
+  "current_balance": 3509.22
+ },
+ {
+  "card_id": "K00033",
+  "customer_id": "C0051",
+  "credit_limit": 41600.0,
+  "current_balance": 17851.51
+ },
+ {
+  "card_id": "K00034",
+  "customer_id": "C0052",
+  "credit_limit": 13200.0,
+  "current_balance": 1006.84
+ },
+ {
+  "card_id": "K00035",
+  "customer_id": "C0053",
+  "credit_limit": 3400.0,
+  "current_balance": 1523.77
+ },
+ {
+  "card_id": "K00036",
+  "customer_id": "C0057",
+  "credit_limit": 6100.0,
+  "current_balance": 659.94
+ },
+ {
+  "card_id": "K00037",
+  "customer_id": "C0058",
+  "credit_limit": 24100.0,
+  "current_balance": 9775.12
+ },
+ {
+  "card_id": "K00038",
+  "customer_id": "C0059",
+  "credit_limit": 32800.0,
+  "current_balance": 6475.04
+ },
+ {
+  "card_id": "K00039",
+  "customer_id": "C0060",
+  "credit_limit": 20800.0,
+  "current_balance": 1402.14
+ },
+ {
+  "card_id": "K00040",
+  "customer_id": "C0062",
+  "credit_limit": 9600.0,
+  "current_balance": 1374.47
+ },
+ {
+  "card_id": "K00041",
+  "customer_id": "C0064",
+  "credit_limit": 22300.0,
+  "current_balance": 3277.74
+ },
+ {
+  "card_id": "K00042",
+  "customer_id": "C0065",
+  "credit_limit": 13100.0,
+  "current_balance": 5609.65
+ },
+ {
+  "card_id": "K00043",
+  "customer_id": "C0068",
+  "credit_limit": 4500.0,
+  "current_balance": 2235.26
+ },
+ {
+  "card_id": "K00044",
+  "customer_id": "C0069",
+  "credit_limit": 3100.0,
+  "current_balance": 863.2
+ },
+ {
+  "card_id": "K00045",
+  "customer_id": "C0070",
+  "credit_limit": 11200.0,
+  "current_balance": 3489.78
+ },
+ {
+  "card_id": "K00046",
+  "customer_id": "C0071",
+  "credit_limit": 19400.0,
+  "current_balance": 2399.22
+ },
+ {
+  "card_id": "K00047",
+  "customer_id": "C0072",
+  "credit_limit": 16400.0,
+  "current_balance": 1393.58
+ },
+ {
+  "card_id": "K00048",
+  "customer_id": "C0073",
+  "credit_limit": 49800.0,
+  "current_balance": 23364.27
+ },
+ {
+  "card_id": "K00049",
+  "customer_id": "C0075",
+  "credit_limit": 5900.0,
+  "current_balance": 3234.81
+ },
+ {
+  "card_id": "K00050",
+  "customer_id": "C0077",
+  "credit_limit": 7300.0,
+  "current_balance": 1543.3
+ },
+ {
+  "card_id": "K00051",
+  "customer_id": "C0079",
+  "credit_limit": 10900.0,
+  "current_balance": 2775.32
+ },
+ {
+  "card_id": "K00052",
+  "customer_id": "C0080",
+  "credit_limit": 14400.0,
+  "current_balance": 6013.77
+ },
+ {
+  "card_id": "K00053",
+  "customer_id": "C0081",
+  "credit_limit": 6900.0,
+  "current_balance": 3897.2
+ },
+ {
+  "card_id": "K00054",
+  "customer_id": "C0082",
+  "credit_limit": 20600.0,
+  "current_balance": 1620.28
+ },
+ {
+  "card_id": "K00055",
+  "customer_id": "C0083",
+  "credit_limit": 7300.0,
+  "current_balance": 2299.07
+ },
+ {
+  "card_id": "K00056",
+  "customer_id": "C0084",
+  "credit_limit": 36800.0,
+  "current_balance": 17314.64
+ },
+ {
+  "card_id": "K00057",
+  "customer_id": "C0085",
+  "credit_limit": 10800.0,
+  "current_balance": 3205.19
+ },
+ {
+  "card_id": "K00058",
+  "customer_id": "C0090",
+  "credit_limit": 2000.0,
+  "current_balance": 944.48
+ },
+ {
+  "card_id": "K00059",
+  "customer_id": "C0091",
+  "credit_limit": 15700.0,
+  "current_balance": 5471.0
+ },
+ {
+  "card_id": "K00060",
+  "customer_id": "C0092",
+  "credit_limit": 15000.0,
+  "current_balance": 4496.5
+ },
+ {
+  "card_id": "K00061",
+  "customer_id": "C0093",
+  "credit_limit": 25500.0,
+  "current_balance": 13392.38
+ },
+ {
+  "card_id": "K00062",
+  "customer_id": "C0094",
+  "credit_limit": 27000.0,
+  "current_balance": 4201.71
+ },
+ {
+  "card_id": "K00063",
+  "customer_id": "C0095",
+  "credit_limit": 5700.0,
+  "current_balance": 1293.49
+ },
+ {
+  "card_id": "K00064",
+  "customer_id": "C0096",
+  "credit_limit": 6700.0,
+  "current_balance": 2322.1
+ },
+ {
+  "card_id": "K00065",
+  "customer_id": "C0097",
+  "credit_limit": 6600.0,
+  "current_balance": 2058.22
+ },
+ {
+  "card_id": "K00066",
+  "customer_id": "C0098",
+  "credit_limit": 12500.0,
+  "current_balance": 6906.56
+ },
+ {
+  "card_id": "K00067",
+  "customer_id": "C0101",
+  "credit_limit": 11400.0,
+  "current_balance": 2346.62
+ },
+ {
+  "card_id": "K00068",
+  "customer_id": "C0103",
+  "credit_limit": 8600.0,
+  "current_balance": 1839.35
+ },
+ {
+  "card_id": "K00069",
+  "customer_id": "C0104",
+  "credit_limit": 27600.0,
+  "current_balance": 6073.1
+ },
+ {
+  "card_id": "K00070",
+  "customer_id": "C0107",
+  "credit_limit": 38900.0,
+  "current_balance": 17220.93
+ },
+ {
+  "card_id": "K00071",
+  "customer_id": "C0108",
+  "credit_limit": 11500.0,
+  "current_balance": 1272.57
+ },
+ {
+  "card_id": "K00072",
+  "customer_id": "C0109",
+  "credit_limit": 10700.0,
+  "current_balance": 4344.11
+ },
+ {
+  "card_id": "K00073",
+  "customer_id": "C0112",
+  "credit_limit": 8000.0,
+  "current_balance": 2978.13
+ },
+ {
+  "card_id": "K00074",
+  "customer_id": "C0114",
+  "credit_limit": 19800.0,
+  "current_balance": 5170.42
+ },
+ {
+  "card_id": "K00075",
+  "customer_id": "C0115",
+  "credit_limit": 2200.0,
+  "current_balance": 582.42
+ },
+ {
+  "card_id": "K00076",
+  "customer_id": "C0116",
+  "credit_limit": 1700.0,
+  "current_balance": 519.96
+ },
+ {
+  "card_id": "K00077",
+  "customer_id": "C0117",
+  "credit_limit": 5400.0,
+  "current_balance": 1952.84
+ },
+ {
+  "card_id": "K00078",
+  "customer_id": "C0118",
+  "credit_limit": 20400.0,
+  "current_balance": 3543.3
+ },
+ {
+  "card_id": "K00079",
+  "customer_id": "C0121",
+  "credit_limit": 7900.0,
+  "current_balance": 1387.65
+ },
+ {
+  "card_id": "K00080",
+  "customer_id": "C0124",
+  "credit_limit": 8500.0,
+  "current_balance": 593.87
+ },
+ {
+  "card_id": "K00081",
+  "customer_id": "C0125",
+  "credit_limit": 8800.0,
+  "current_balance": 4073.77
+ },
+ {
+  "card_id": "K00082",
+  "customer_id": "C0126",
+  "credit_limit": 17800.0,
+  "current_balance": 4105.95
+ },
+ {
+  "card_id": "K00083",
+  "customer_id": "C0127",
+  "credit_limit": 21300.0,
+  "current_balance": 12645.93
+ },
+ {
+  "card_id": "K00084",
+  "customer_id": "C0128",
+  "credit_limit": 12800.0,
+  "current_balance": 3593.08
+ },
+ {
+  "card_id": "K00085",
+  "customer_id": "C0129",
+  "credit_limit": 6200.0,
+  "current_balance": 1572.37
+ },
+ {
+  "card_id": "K00086",
+  "customer_id": "C0130",
+  "credit_limit": 50200.0,
+  "current_balance": 13686.47
+ },
+ {
+  "card_id": "K00087",
+  "customer_id": "C0131",
+  "credit_limit": 4600.0,
+  "current_balance": 1601.15
+ },
+ {
+  "card_id": "K00088",
+  "customer_id": "C0132",
+  "credit_limit": 9600.0,
+  "current_balance": 2501.03
+ },
+ {
+  "card_id": "K00089",
+  "customer_id": "C0133",
+  "credit_limit": 11300.0,
+  "current_balance": 2851.48
+ },
+ {
+  "card_id": "K00090",
+  "customer_id": "C0135",
+  "credit_limit": 2100.0,
+  "current_balance": 792.71
+ },
+ {
+  "card_id": "K00091",
+  "customer_id": "C0137",
+  "credit_limit": 6400.0,
+  "current_balance": 3835.4
+ },
+ {
+  "card_id": "K00092",
+  "customer_id": "C0138",
+  "credit_limit": 2400.0,
+  "current_balance": 478.79
+ },
+ {
+  "card_id": "K00093",
+  "customer_id": "C0139",
+  "credit_limit": 10000.0,
+  "current_balance": 3794.97
+ },
+ {
+  "card_id": "K00094",
+  "customer_id": "C0140",
+  "credit_limit": 20200.0,
+  "current_balance": 6299.47
+ },
+ {
+  "card_id": "K00095",
+  "customer_id": "C0142",
+  "credit_limit": 12000.0,
+  "current_balance": 5799.71
+ },
+ {
+  "card_id": "K00096",
+  "customer_id": "C0143",
+  "credit_limit": 5800.0,
+  "current_balance": 1383.99
+ },
+ {
+  "card_id": "K00097",
+  "customer_id": "C0146",
+  "credit_limit": 25200.0,
+  "current_balance": 7443.58
+ },
+ {
+  "card_id": "K00098",
+  "customer_id": "C0147",
+  "credit_limit": 16300.0,
+  "current_balance": 8344.57
+ },
+ {
+  "card_id": "K00099",
+  "customer_id": "C0148",
+  "credit_limit": 4000.0,
+  "current_balance": 1482.71
+ },
+ {
+  "card_id": "K00100",
+  "customer_id": "C0150",
+  "credit_limit": 8900.0,
+  "current_balance": 3174.18
+ },
+ {
+  "card_id": "K00101",
+  "customer_id": "C0152",
+  "credit_limit": 14500.0,
+  "current_balance": 4686.08
+ },
+ {
+  "card_id": "K00102",
+  "customer_id": "C0153",
+  "credit_limit": 36000.0,
+  "current_balance": 11740.32
+ },
+ {
+  "card_id": "K00103",
+  "customer_id": "C0154",
+  "credit_limit": 17500.0,
+  "current_balance": 5929.41
+ },
+ {
+  "card_id": "K00104",
+  "customer_id": "C0155",
+  "credit_limit": 8100.0,
+  "current_balance": 2089.77
+ },
+ {
+  "card_id": "K00105",
+  "customer_id": "C0156",
+  "credit_limit": 23500.0,
+  "current_balance": 4366.64
+ },
+ {
+  "card_id": "K00106",
+  "customer_id": "C0157",
+  "credit_limit": 15000.0,
+  "current_balance": 3415.86
+ },
+ {
+  "card_id": "K00107",
+  "customer_id": "C0158",
+  "credit_limit": 17600.0,
+  "current_balance": 9724.46
+ },
+ {
+  "card_id": "K00108",
+  "customer_id": "C0159",
+  "credit_limit": 6800.0,
+  "current_balance": 3165.67
+ },
+ {
+  "card_id": "K00109",
+  "customer_id": "C0160",
+  "credit_limit": 5600.0,
+  "current_balance": 2141.4
+ },
+ {
+  "card_id": "K00110",
+  "customer_id": "C0161",
+  "credit_limit": 45300.0,
+  "current_balance": 17351.95
+ },
+ {
+  "card_id": "K00111",
+  "customer_id": "C0162",
+  "credit_limit": 6600.0,
+  "current_balance": 2279.13
+ },
+ {
+  "card_id": "K00112",
+  "customer_id": "C0163",
+  "credit_limit": 10700.0,
+  "current_balance": 2817.55
+ },
+ {
+  "card_id": "K00113",
+  "customer_id": "C0166",
+  "credit_limit": 15500.0,
+  "current_balance": 9067.26
+ },
+ {
+  "card_id": "K00114",
+  "customer_id": "C0167",
+  "credit_limit": 58400.0,
+  "current_balance": 14515.16
+ },
+ {
+  "card_id": "K00115",
+  "customer_id": "C0170",
+  "credit_limit": 19100.0,
+  "current_balance": 2404.44
+ },
+ {
+  "card_id": "K00116",
+  "customer_id": "C0171",
+  "credit_limit": 7300.0,
+  "current_balance": 1540.69
+ },
+ {
+  "card_id": "K00117",
+  "customer_id": "C0172",
+  "credit_limit": 16700.0,
+  "current_balance": 7831.62
+ },
+ {
+  "card_id": "K00118",
+  "customer_id": "C0173",
+  "credit_limit": 16900.0,
+  "current_balance": 1918.5
+ },
+ {
+  "card_id": "K00119",
+  "customer_id": "C0174",
+  "credit_limit": 17400.0,
+  "current_balance": 7221.13
+ },
+ {
+  "card_id": "K00120",
+  "customer_id": "C0175",
+  "credit_limit": 25100.0,
+  "current_balance": 5410.74
+ },
+ {
+  "card_id": "K00121",
+  "customer_id": "C0177",
+  "credit_limit": 2300.0,
+  "current_balance": 628.17
+ },
+ {
+  "card_id": "K00122",
+  "customer_id": "C0178",
+  "credit_limit": 9200.0,
+  "current_balance": 3534.03
+ },
+ {
+  "card_id": "K00123",
+  "customer_id": "C0179",
+  "credit_limit": 67200.0,
+  "current_balance": 15432.36
+ },
+ {
+  "card_id": "K00124",
+  "customer_id": "C0180",
+  "credit_limit": 3200.0,
+  "current_balance": 1602.89
+ },
+ {
+  "card_id": "K00125",
+  "customer_id": "C0182",
+  "credit_limit": 11700.0,
+  "current_balance": 4234.32
+ },
+ {
+  "card_id": "K00126",
+  "customer_id": "C0183",
+  "credit_limit": 5900.0,
+  "current_balance": 2202.31
+ },
+ {
+  "card_id": "K00127",
+  "customer_id": "C0184",
+  "credit_limit": 15000.0,
+  "current_balance": 3607.05
+ },
+ {
+  "card_id": "K00128",
+  "customer_id": "C0186",
+  "credit_limit": 25600.0,
+  "current_balance": 5194.0
+ },
+ {
+  "card_id": "K00129",
+  "customer_id": "C0187",
+  "credit_limit": 6900.0,
+  "current_balance": 3038.75
+ },
+ {
+  "card_id": "K00130",
+  "customer_id": "C0188",
+  "credit_limit": 7400.0,
+  "current_balance": 2119.57
+ },
+ {
+  "card_id": "K00131",
+  "customer_id": "C0190",
+  "credit_limit": 24200.0,
+  "current_balance": 8563.04
+ },
+ {
+  "card_id": "K00132",
+  "customer_id": "C0192",
+  "credit_limit": 2900.0,
+  "current_balance": 736.82
+ },
+ {
+  "card_id": "K00133",
+  "customer_id": "C0195",
+  "credit_limit": 10400.0,
+  "current_balance": 4869.16
+ },
+ {
+  "card_id": "K00134",
+  "customer_id": "C0196",
+  "credit_limit": 12300.0,
+  "current_balance": 4663.02
+ },
+ {
+  "card_id": "K00135",
+  "customer_id": "C0198",
+  "credit_limit": 5400.0,
+  "current_balance": 2762.62
+ },
+ {
+  "card_id": "K00136",
+  "customer_id": "C0199",
+  "credit_limit": 53100.0,
+  "current_balance": 8105.92
+ },
+ {
+  "card_id": "K00137",
+  "customer_id": "C0200",
+  "credit_limit": 13900.0,
+  "current_balance": 4394.85
+ },
+ {
+  "card_id": "K00138",
+  "customer_id": "C0202",
+  "credit_limit": 13300.0,
+  "current_balance": 6566.31
+ },
+ {
+  "card_id": "K00139",
+  "customer_id": "C0203",
+  "credit_limit": 15200.0,
+  "current_balance": 2451.05
+ },
+ {
+  "card_id": "K00140",
+  "customer_id": "C0205",
+  "credit_limit": 21800.0,
+  "current_balance": 10912.04
+ },
+ {
+  "card_id": "K00141",
+  "customer_id": "C0206",
+  "credit_limit": 22800.0,
+  "current_balance": 7084.42
+ },
+ {
+  "card_id": "K00142",
+  "customer_id": "C0209",
+  "credit_limit": 45800.0,
+  "current_balance": 20655.53
+ },
+ {
+  "card_id": "K00143",
+  "customer_id": "C0211",
+  "credit_limit": 55100.0,
+  "current_balance": 11328.08
+ },
+ {
+  "card_id": "K00144",
+  "customer_id": "C0212",
+  "credit_limit": 41500.0,
+  "current_balance": 8348.95
+ },
+ {
+  "card_id": "K00145",
+  "customer_id": "C0213",
+  "credit_limit": 7900.0,
+  "current_balance": 4822.78
+ },
+ {
+  "card_id": "K00146",
+  "customer_id": "C0214",
+  "credit_limit": 18900.0,
+  "current_balance": 6693.09
+ },
+ {
+  "card_id": "K00147",
+  "customer_id": "C0215",
+  "credit_limit": 6800.0,
+  "current_balance": 1683.55
+ },
+ {
+  "card_id": "K00148",
+  "customer_id": "C0218",
+  "credit_limit": 7700.0,
+  "current_balance": 1993.47
+ },
+ {
+  "card_id": "K00149",
+  "customer_id": "C0220",
+  "credit_limit": 11200.0,
+  "current_balance": 3965.17
+ },
+ {
+  "card_id": "K00150",
+  "customer_id": "C0221",
+  "credit_limit": 7000.0,
+  "current_balance": 843.46
+ },
+ {
+  "card_id": "K00151",
+  "customer_id": "C0222",
+  "credit_limit": 2600.0,
+  "current_balance": 370.72
+ },
+ {
+  "card_id": "K00152",
+  "customer_id": "C0223",
+  "credit_limit": 8100.0,
+  "current_balance": 4050.9
+ },
+ {
+  "card_id": "K00153",
+  "customer_id": "C0224",
+  "credit_limit": 3900.0,
+  "current_balance": 838.31
+ },
+ {
+  "card_id": "K00154",
+  "customer_id": "C0225",
+  "credit_limit": 5000.0,
+  "current_balance": 1547.88
+ },
+ {
+  "card_id": "K00155",
+  "customer_id": "C0226",
+  "credit_limit": 12900.0,
+  "current_balance": 4313.32
+ },
+ {
+  "card_id": "K00156",
+  "customer_id": "C0227",
+  "credit_limit": 44700.0,
+  "current_balance": 14027.18
+ },
+ {
+  "card_id": "K00157",
+  "customer_id": "C0228",
+  "credit_limit": 7900.0,
+  "current_balance": 1202.22
+ },
+ {
+  "card_id": "K00158",
+  "customer_id": "C0230",
+  "credit_limit": 6800.0,
+  "current_balance": 3181.7
+ },
+ {
+  "card_id": "K00159",
+  "customer_id": "C0231",
+  "credit_limit": 10300.0,
+  "current_balance": 1839.61
+ },
+ {
+  "card_id": "K00160",
+  "customer_id": "C0232",
+  "credit_limit": 3700.0,
+  "current_balance": 885.75
+ },
+ {
+  "card_id": "K00161",
+  "customer_id": "C0233",
+  "credit_limit": 17000.0,
+  "current_balance": 4776.48
+ },
+ {
+  "card_id": "K00162",
+  "customer_id": "C0234",
+  "credit_limit": 8200.0,
+  "current_balance": 2511.67
+ },
+ {
+  "card_id": "K00163",
+  "customer_id": "C0235",
+  "credit_limit": 12400.0,
+  "current_balance": 6484.89
+ },
+ {
+  "card_id": "K00164",
+  "customer_id": "C0237",
+  "credit_limit": 42800.0,
+  "current_balance": 9708.08
+ },
+ {
+  "card_id": "K00165",
+  "customer_id": "C0240",
+  "credit_limit": 23700.0,
+  "current_balance": 9925.41
+ },
+ {
+  "card_id": "K00166",
+  "customer_id": "C0242",
+  "credit_limit": 9700.0,
+  "current_balance": 1258.0
+ },
+ {
+  "card_id": "K00167",
+  "customer_id": "C0243",
+  "credit_limit": 6300.0,
+  "current_balance": 993.21
+ },
+ {
+  "card_id": "K00168",
+  "customer_id": "C0245",
+  "credit_limit": 49000.0,
+  "current_balance": 4729.42
+ },
+ {
+  "card_id": "K00169",
+  "customer_id": "C0247",
+  "credit_limit": 17400.0,
+  "current_balance": 7221.91
+ },
+ {
+  "card_id": "K00170",
+  "customer_id": "C0249",
+  "credit_limit": 14000.0,
+  "current_balance": 3312.45
+ },
+ {
+  "card_id": "K00171",
+  "customer_id": "C0250",
+  "credit_limit": 11400.0,
+  "current_balance": 5621.52
+ },
+ {
+  "card_id": "K00172",
+  "customer_id": "C0251",
+  "credit_limit": 2500.0,
+  "current_balance": 357.9
+ },
+ {
+  "card_id": "K00173",
+  "customer_id": "C0253",
+  "credit_limit": 1100.0,
+  "current_balance": 617.35
+ },
+ {
+  "card_id": "K00174",
+  "customer_id": "C0255",
+  "credit_limit": 4000.0,
+  "current_balance": 1042.19
+ },
+ {
+  "card_id": "K00175",
+  "customer_id": "C0256",
+  "credit_limit": 22600.0,
+  "current_balance": 5838.91
+ },
+ {
+  "card_id": "K00176",
+  "customer_id": "C0259",
+  "credit_limit": 23900.0,
+  "current_balance": 8902.31
+ },
+ {
+  "card_id": "K00177",
+  "customer_id": "C0260",
+  "credit_limit": 7600.0,
+  "current_balance": 2531.48
+ },
+ {
+  "card_id": "K00178",
+  "customer_id": "C0262",
+  "credit_limit": 4900.0,
+  "current_balance": 1622.13
+ },
+ {
+  "card_id": "K00179",
+  "customer_id": "C0265",
+  "credit_limit": 18700.0,
+  "current_balance": 9318.15
+ },
+ {
+  "card_id": "K00180",
+  "customer_id": "C0266",
+  "credit_limit": 13900.0,
+  "current_balance": 5133.8
+ },
+ {
+  "card_id": "K00181",
+  "customer_id": "C0268",
+  "credit_limit": 19300.0,
+  "current_balance": 4296.44
+ },
+ {
+  "card_id": "K00182",
+  "customer_id": "C0269",
+  "credit_limit": 1900.0,
+  "current_balance": 625.21
+ },
+ {
+  "card_id": "K00183",
+  "customer_id": "C0272",
+  "credit_limit": 32800.0,
+  "current_balance": 17571.29
+ },
+ {
+  "card_id": "K00184",
+  "customer_id": "C0273",
+  "credit_limit": 35600.0,
+  "current_balance": 10303.22
+ },
+ {
+  "card_id": "K00185",
+  "customer_id": "C0275",
+  "credit_limit": 11400.0,
+  "current_balance": 5649.91
+ },
+ {
+  "card_id": "K00186",
+  "customer_id": "C0277",
+  "credit_limit": 3100.0,
+  "current_balance": 1510.7
+ },
+ {
+  "card_id": "K00187",
+  "customer_id": "C0278",
+  "credit_limit": 17900.0,
+  "current_balance": 8730.94
+ },
+ {
+  "card_id": "K00188",
+  "customer_id": "C0279",
+  "credit_limit": 36300.0,
+  "current_balance": 12713.49
+ },
+ {
+  "card_id": "K00189",
+  "customer_id": "C0280",
+  "credit_limit": 27800.0,
+  "current_balance": 8071.18
+ },
+ {
+  "card_id": "K00190",
+  "customer_id": "C0281",
+  "credit_limit": 6500.0,
+  "current_balance": 760.0
+ },
+ {
+  "card_id": "K00191",
+  "customer_id": "C0282",
+  "credit_limit": 12400.0,
+  "current_balance": 5814.28
+ },
+ {
+  "card_id": "K00192",
+  "customer_id": "C0283",
+  "credit_limit": 4800.0,
+  "current_balance": 1501.84
+ },
+ {
+  "card_id": "K00193",
+  "customer_id": "C0284",
+  "credit_limit": 14600.0,
+  "current_balance": 8250.61
+ },
+ {
+  "card_id": "K00194",
+  "customer_id": "C0285",
+  "credit_limit": 7600.0,
+  "current_balance": 1084.86
+ },
+ {
+  "card_id": "K00195",
+  "customer_id": "C0286",
+  "credit_limit": 3900.0,
+  "current_balance": 1960.04
+ },
+ {
+  "card_id": "K00196",
+  "customer_id": "C0287",
+  "credit_limit": 12300.0,
+  "current_balance": 4982.26
+ },
+ {
+  "card_id": "K00197",
+  "customer_id": "C0288",
+  "credit_limit": 4000.0,
+  "current_balance": 2359.35
+ },
+ {
+  "card_id": "K00198",
+  "customer_id": "C0289",
+  "credit_limit": 24000.0,
+  "current_balance": 8053.3
+ },
+ {
+  "card_id": "K00199",
+  "customer_id": "C0290",
+  "credit_limit": 12000.0,
+  "current_balance": 4199.55
+ },
+ {
+  "card_id": "K00200",
+  "customer_id": "C0291",
+  "credit_limit": 13500.0,
+  "current_balance": 6930.82
+ },
+ {
+  "card_id": "K00201",
+  "customer_id": "C0292",
+  "credit_limit": 12300.0,
+  "current_balance": 4118.88
+ },
+ {
+  "card_id": "K00202",
+  "customer_id": "C0294",
+  "credit_limit": 5300.0,
+  "current_balance": 2110.76
+ },
+ {
+  "card_id": "K00203",
+  "customer_id": "C0295",
+  "credit_limit": 25300.0,
+  "current_balance": 5503.4
+ },
+ {
+  "card_id": "K00204",
+  "customer_id": "C0297",
+  "credit_limit": 4500.0,
+  "current_balance": 1045.95
+ },
+ {
+  "card_id": "K00205",
+  "customer_id": "C0298",
+  "credit_limit": 12100.0,
+  "current_balance": 6563.63
+ },
+ {
+  "card_id": "K00206",
+  "customer_id": "C0299",
+  "credit_limit": 16700.0,
+  "current_balance": 6975.12
+ }
+]

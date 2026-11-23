@@ -1,0 +1,1640 @@
+[
+ {
+  "ticket_id": "T00001",
+  "customer_id": "C0003",
+  "created": "2026-11-01",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00002",
+  "customer_id": "C0003",
+  "created": "2026-10-07",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00003",
+  "customer_id": "C0006",
+  "created": "2026-07-31",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00004",
+  "customer_id": "C0006",
+  "created": "2026-09-26",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00005",
+  "customer_id": "C0007",
+  "created": "2026-08-22",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00006",
+  "customer_id": "C0009",
+  "created": "2026-07-24",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00007",
+  "customer_id": "C0009",
+  "created": "2026-10-21",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00008",
+  "customer_id": "C0010",
+  "created": "2026-07-02",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00009",
+  "customer_id": "C0011",
+  "created": "2026-07-17",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00010",
+  "customer_id": "C0011",
+  "created": "2026-11-15",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00011",
+  "customer_id": "C0013",
+  "created": "2026-07-01",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00012",
+  "customer_id": "C0015",
+  "created": "2026-10-20",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00013",
+  "customer_id": "C0017",
+  "created": "2026-11-05",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00014",
+  "customer_id": "C0018",
+  "created": "2026-07-24",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00015",
+  "customer_id": "C0018",
+  "created": "2026-10-21",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00016",
+  "customer_id": "C0019",
+  "created": "2026-06-28",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00017",
+  "customer_id": "C0019",
+  "created": "2026-10-22",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00018",
+  "customer_id": "C0019",
+  "created": "2026-07-15",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00019",
+  "customer_id": "C0020",
+  "created": "2026-10-20",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00020",
+  "customer_id": "C0021",
+  "created": "2026-09-10",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00021",
+  "customer_id": "C0021",
+  "created": "2026-09-19",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00022",
+  "customer_id": "C0023",
+  "created": "2026-08-30",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00023",
+  "customer_id": "C0023",
+  "created": "2026-08-24",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00024",
+  "customer_id": "C0024",
+  "created": "2026-08-28",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00025",
+  "customer_id": "C0028",
+  "created": "2026-08-27",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00026",
+  "customer_id": "C0028",
+  "created": "2026-07-03",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00027",
+  "customer_id": "C0028",
+  "created": "2026-09-03",
+  "category": "fee dispute",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00028",
+  "customer_id": "C0032",
+  "created": "2026-11-14",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00029",
+  "customer_id": "C0035",
+  "created": "2026-08-21",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00030",
+  "customer_id": "C0035",
+  "created": "2026-09-16",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00031",
+  "customer_id": "C0036",
+  "created": "2026-08-10",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00032",
+  "customer_id": "C0036",
+  "created": "2026-09-26",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00033",
+  "customer_id": "C0038",
+  "created": "2026-09-04",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00034",
+  "customer_id": "C0038",
+  "created": "2026-09-05",
+  "category": "branch service",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00035",
+  "customer_id": "C0038",
+  "created": "2026-09-03",
+  "category": "fee dispute",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00036",
+  "customer_id": "C0039",
+  "created": "2026-07-07",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00037",
+  "customer_id": "C0039",
+  "created": "2026-07-05",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00038",
+  "customer_id": "C0040",
+  "created": "2026-10-11",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00039",
+  "customer_id": "C0040",
+  "created": "2026-07-08",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00040",
+  "customer_id": "C0041",
+  "created": "2026-10-16",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00041",
+  "customer_id": "C0041",
+  "created": "2026-11-08",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00042",
+  "customer_id": "C0043",
+  "created": "2026-08-22",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00043",
+  "customer_id": "C0045",
+  "created": "2026-09-05",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00044",
+  "customer_id": "C0047",
+  "created": "2026-07-22",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00045",
+  "customer_id": "C0048",
+  "created": "2026-07-14",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00046",
+  "customer_id": "C0048",
+  "created": "2026-08-03",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00047",
+  "customer_id": "C0048",
+  "created": "2026-07-24",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00048",
+  "customer_id": "C0049",
+  "created": "2026-08-11",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00049",
+  "customer_id": "C0049",
+  "created": "2026-11-18",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00050",
+  "customer_id": "C0050",
+  "created": "2026-07-03",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00051",
+  "customer_id": "C0056",
+  "created": "2026-10-21",
+  "category": "mobile app issue",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00052",
+  "customer_id": "C0058",
+  "created": "2026-07-29",
+  "category": "loan query",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00053",
+  "customer_id": "C0058",
+  "created": "2026-09-18",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00054",
+  "customer_id": "C0059",
+  "created": "2026-09-05",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00055",
+  "customer_id": "C0059",
+  "created": "2026-10-04",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00056",
+  "customer_id": "C0060",
+  "created": "2026-11-06",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00057",
+  "customer_id": "C0060",
+  "created": "2026-09-03",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00058",
+  "customer_id": "C0063",
+  "created": "2026-09-30",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00059",
+  "customer_id": "C0071",
+  "created": "2026-10-02",
+  "category": "interest rate complaint",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00060",
+  "customer_id": "C0071",
+  "created": "2026-11-08",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00061",
+  "customer_id": "C0071",
+  "created": "2026-09-16",
+  "category": "fee dispute",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00062",
+  "customer_id": "C0073",
+  "created": "2026-11-12",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00063",
+  "customer_id": "C0073",
+  "created": "2026-09-23",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00064",
+  "customer_id": "C0076",
+  "created": "2026-08-02",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00065",
+  "customer_id": "C0077",
+  "created": "2026-07-25",
+  "category": "card fraud alert",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00066",
+  "customer_id": "C0077",
+  "created": "2026-07-31",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00067",
+  "customer_id": "C0079",
+  "created": "2026-07-25",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00068",
+  "customer_id": "C0080",
+  "created": "2026-11-22",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00069",
+  "customer_id": "C0081",
+  "created": "2026-07-19",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00070",
+  "customer_id": "C0082",
+  "created": "2026-09-07",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00071",
+  "customer_id": "C0082",
+  "created": "2026-10-14",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00072",
+  "customer_id": "C0082",
+  "created": "2026-09-12",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00073",
+  "customer_id": "C0085",
+  "created": "2026-10-28",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00074",
+  "customer_id": "C0085",
+  "created": "2026-09-30",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00075",
+  "customer_id": "C0087",
+  "created": "2026-09-15",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00076",
+  "customer_id": "C0088",
+  "created": "2026-08-08",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00077",
+  "customer_id": "C0088",
+  "created": "2026-10-04",
+  "category": "card fraud alert",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00078",
+  "customer_id": "C0090",
+  "created": "2026-09-07",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00079",
+  "customer_id": "C0090",
+  "created": "2026-08-28",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00080",
+  "customer_id": "C0091",
+  "created": "2026-07-21",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00081",
+  "customer_id": "C0091",
+  "created": "2026-10-30",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00082",
+  "customer_id": "C0094",
+  "created": "2026-11-21",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00083",
+  "customer_id": "C0096",
+  "created": "2026-10-20",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00084",
+  "customer_id": "C0096",
+  "created": "2026-11-01",
+  "category": "fee dispute",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00085",
+  "customer_id": "C0097",
+  "created": "2026-06-28",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00086",
+  "customer_id": "C0097",
+  "created": "2026-09-13",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00087",
+  "customer_id": "C0098",
+  "created": "2026-11-12",
+  "category": "card fraud alert",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00088",
+  "customer_id": "C0098",
+  "created": "2026-08-10",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00089",
+  "customer_id": "C0098",
+  "created": "2026-10-04",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00090",
+  "customer_id": "C0099",
+  "created": "2026-11-15",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00091",
+  "customer_id": "C0099",
+  "created": "2026-06-28",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00092",
+  "customer_id": "C0102",
+  "created": "2026-08-18",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00093",
+  "customer_id": "C0102",
+  "created": "2026-10-27",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00094",
+  "customer_id": "C0102",
+  "created": "2026-09-18",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00095",
+  "customer_id": "C0104",
+  "created": "2026-11-18",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00096",
+  "customer_id": "C0104",
+  "created": "2026-10-24",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00097",
+  "customer_id": "C0104",
+  "created": "2026-10-28",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00098",
+  "customer_id": "C0105",
+  "created": "2026-09-17",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00099",
+  "customer_id": "C0109",
+  "created": "2026-07-14",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00100",
+  "customer_id": "C0110",
+  "created": "2026-09-21",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00101",
+  "customer_id": "C0111",
+  "created": "2026-09-11",
+  "category": "fee dispute",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00102",
+  "customer_id": "C0111",
+  "created": "2026-10-01",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00103",
+  "customer_id": "C0112",
+  "created": "2026-07-24",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00104",
+  "customer_id": "C0112",
+  "created": "2026-07-08",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00105",
+  "customer_id": "C0117",
+  "created": "2026-07-30",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00106",
+  "customer_id": "C0121",
+  "created": "2026-07-06",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00107",
+  "customer_id": "C0122",
+  "created": "2026-09-26",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00108",
+  "customer_id": "C0123",
+  "created": "2026-09-17",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00109",
+  "customer_id": "C0126",
+  "created": "2026-07-31",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00110",
+  "customer_id": "C0127",
+  "created": "2026-08-23",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00111",
+  "customer_id": "C0132",
+  "created": "2026-11-15",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00112",
+  "customer_id": "C0133",
+  "created": "2026-07-18",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00113",
+  "customer_id": "C0134",
+  "created": "2026-07-21",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00114",
+  "customer_id": "C0134",
+  "created": "2026-07-21",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00115",
+  "customer_id": "C0136",
+  "created": "2026-08-28",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00116",
+  "customer_id": "C0137",
+  "created": "2026-11-05",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00117",
+  "customer_id": "C0137",
+  "created": "2026-11-09",
+  "category": "branch service",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00118",
+  "customer_id": "C0139",
+  "created": "2026-07-23",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00119",
+  "customer_id": "C0140",
+  "created": "2026-11-04",
+  "category": "loan query",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00120",
+  "customer_id": "C0140",
+  "created": "2026-09-03",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00121",
+  "customer_id": "C0144",
+  "created": "2026-10-24",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00122",
+  "customer_id": "C0147",
+  "created": "2026-10-10",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00123",
+  "customer_id": "C0147",
+  "created": "2026-07-28",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00124",
+  "customer_id": "C0147",
+  "created": "2026-08-25",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00125",
+  "customer_id": "C0149",
+  "created": "2026-08-20",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00126",
+  "customer_id": "C0151",
+  "created": "2026-08-17",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00127",
+  "customer_id": "C0154",
+  "created": "2026-10-07",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00128",
+  "customer_id": "C0161",
+  "created": "2026-07-08",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00129",
+  "customer_id": "C0166",
+  "created": "2026-09-08",
+  "category": "interest rate complaint",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00130",
+  "customer_id": "C0166",
+  "created": "2026-11-14",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00131",
+  "customer_id": "C0166",
+  "created": "2026-11-20",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00132",
+  "customer_id": "C0167",
+  "created": "2026-10-02",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00133",
+  "customer_id": "C0168",
+  "created": "2026-11-01",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00134",
+  "customer_id": "C0170",
+  "created": "2026-11-02",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00135",
+  "customer_id": "C0170",
+  "created": "2026-10-28",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00136",
+  "customer_id": "C0174",
+  "created": "2026-07-10",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00137",
+  "customer_id": "C0174",
+  "created": "2026-08-05",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00138",
+  "customer_id": "C0174",
+  "created": "2026-08-10",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00139",
+  "customer_id": "C0175",
+  "created": "2026-08-19",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00140",
+  "customer_id": "C0176",
+  "created": "2026-08-22",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00141",
+  "customer_id": "C0181",
+  "created": "2026-07-27",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00142",
+  "customer_id": "C0181",
+  "created": "2026-08-21",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00143",
+  "customer_id": "C0181",
+  "created": "2026-06-27",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00144",
+  "customer_id": "C0182",
+  "created": "2026-10-31",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00145",
+  "customer_id": "C0185",
+  "created": "2026-07-19",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00146",
+  "customer_id": "C0185",
+  "created": "2026-09-29",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00147",
+  "customer_id": "C0188",
+  "created": "2026-10-22",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00148",
+  "customer_id": "C0190",
+  "created": "2026-07-20",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00149",
+  "customer_id": "C0190",
+  "created": "2026-11-13",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00150",
+  "customer_id": "C0190",
+  "created": "2026-10-08",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00151",
+  "customer_id": "C0192",
+  "created": "2026-06-26",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00152",
+  "customer_id": "C0194",
+  "created": "2026-09-12",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00153",
+  "customer_id": "C0194",
+  "created": "2026-07-16",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00154",
+  "customer_id": "C0195",
+  "created": "2026-08-28",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00155",
+  "customer_id": "C0196",
+  "created": "2026-07-17",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00156",
+  "customer_id": "C0196",
+  "created": "2026-06-28",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00157",
+  "customer_id": "C0196",
+  "created": "2026-08-01",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00158",
+  "customer_id": "C0198",
+  "created": "2026-09-07",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00159",
+  "customer_id": "C0199",
+  "created": "2026-09-12",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00160",
+  "customer_id": "C0199",
+  "created": "2026-08-17",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00161",
+  "customer_id": "C0203",
+  "created": "2026-09-03",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00162",
+  "customer_id": "C0203",
+  "created": "2026-08-22",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00163",
+  "customer_id": "C0206",
+  "created": "2026-06-28",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00164",
+  "customer_id": "C0209",
+  "created": "2026-08-04",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00165",
+  "customer_id": "C0209",
+  "created": "2026-08-29",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00166",
+  "customer_id": "C0212",
+  "created": "2026-08-15",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00167",
+  "customer_id": "C0212",
+  "created": "2026-11-05",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00168",
+  "customer_id": "C0213",
+  "created": "2026-11-03",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00169",
+  "customer_id": "C0213",
+  "created": "2026-11-22",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00170",
+  "customer_id": "C0214",
+  "created": "2026-09-28",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00171",
+  "customer_id": "C0215",
+  "created": "2026-08-11",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00172",
+  "customer_id": "C0218",
+  "created": "2026-08-07",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00173",
+  "customer_id": "C0222",
+  "created": "2026-07-18",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00174",
+  "customer_id": "C0224",
+  "created": "2026-11-21",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00175",
+  "customer_id": "C0224",
+  "created": "2026-09-12",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00176",
+  "customer_id": "C0226",
+  "created": "2026-08-16",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00177",
+  "customer_id": "C0233",
+  "created": "2026-10-02",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00178",
+  "customer_id": "C0233",
+  "created": "2026-07-03",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00179",
+  "customer_id": "C0233",
+  "created": "2026-11-20",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00180",
+  "customer_id": "C0239",
+  "created": "2026-07-28",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00181",
+  "customer_id": "C0240",
+  "created": "2026-09-02",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00182",
+  "customer_id": "C0242",
+  "created": "2026-08-03",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00183",
+  "customer_id": "C0244",
+  "created": "2026-07-10",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00184",
+  "customer_id": "C0244",
+  "created": "2026-07-27",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00185",
+  "customer_id": "C0246",
+  "created": "2026-07-31",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00186",
+  "customer_id": "C0246",
+  "created": "2026-07-30",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00187",
+  "customer_id": "C0248",
+  "created": "2026-08-22",
+  "category": "card fraud alert",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00188",
+  "customer_id": "C0249",
+  "created": "2026-11-20",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00189",
+  "customer_id": "C0250",
+  "created": "2026-09-07",
+  "category": "branch service",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00190",
+  "customer_id": "C0250",
+  "created": "2026-08-11",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00191",
+  "customer_id": "C0250",
+  "created": "2026-09-06",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00192",
+  "customer_id": "C0255",
+  "created": "2026-09-22",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00193",
+  "customer_id": "C0255",
+  "created": "2026-07-08",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00194",
+  "customer_id": "C0259",
+  "created": "2026-09-02",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00195",
+  "customer_id": "C0259",
+  "created": "2026-09-08",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00196",
+  "customer_id": "C0259",
+  "created": "2026-09-10",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00197",
+  "customer_id": "C0267",
+  "created": "2026-08-07",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00198",
+  "customer_id": "C0268",
+  "created": "2026-07-12",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00199",
+  "customer_id": "C0272",
+  "created": "2026-10-15",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00200",
+  "customer_id": "C0272",
+  "created": "2026-11-13",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00201",
+  "customer_id": "C0274",
+  "created": "2026-10-01",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00202",
+  "customer_id": "C0274",
+  "created": "2026-08-17",
+  "category": "branch service",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00203",
+  "customer_id": "C0274",
+  "created": "2026-06-29",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00204",
+  "customer_id": "C0276",
+  "created": "2026-07-18",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00205",
+  "customer_id": "C0276",
+  "created": "2026-09-18",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00206",
+  "customer_id": "C0280",
+  "created": "2026-11-10",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00207",
+  "customer_id": "C0282",
+  "created": "2026-10-07",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00208",
+  "customer_id": "C0282",
+  "created": "2026-11-11",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00209",
+  "customer_id": "C0282",
+  "created": "2026-10-24",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00210",
+  "customer_id": "C0283",
+  "created": "2026-07-01",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00211",
+  "customer_id": "C0283",
+  "created": "2026-08-17",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00212",
+  "customer_id": "C0283",
+  "created": "2026-09-30",
+  "category": "mobile app issue",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00213",
+  "customer_id": "C0284",
+  "created": "2026-07-12",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00214",
+  "customer_id": "C0284",
+  "created": "2026-10-01",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00215",
+  "customer_id": "C0284",
+  "created": "2026-10-04",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00216",
+  "customer_id": "C0286",
+  "created": "2026-09-02",
+  "category": "card fraud alert",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00217",
+  "customer_id": "C0286",
+  "created": "2026-08-25",
+  "category": "interest rate complaint",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00218",
+  "customer_id": "C0286",
+  "created": "2026-08-03",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00219",
+  "customer_id": "C0288",
+  "created": "2026-10-29",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00220",
+  "customer_id": "C0288",
+  "created": "2026-07-29",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00221",
+  "customer_id": "C0288",
+  "created": "2026-11-21",
+  "category": "fee dispute",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00222",
+  "customer_id": "C0292",
+  "created": "2026-11-01",
+  "category": "loan query",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00223",
+  "customer_id": "C0292",
+  "created": "2026-08-07",
+  "category": "account closure enquiry",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00224",
+  "customer_id": "C0292",
+  "created": "2026-08-03",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00225",
+  "customer_id": "C0297",
+  "created": "2026-10-21",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00226",
+  "customer_id": "C0297",
+  "created": "2026-11-19",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00227",
+  "customer_id": "C0297",
+  "created": "2026-10-07",
+  "category": "loan query",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00228",
+  "customer_id": "C0298",
+  "created": "2026-07-27",
+  "category": "card fraud alert",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00229",
+  "customer_id": "C0298",
+  "created": "2026-11-15",
+  "category": "branch service",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00230",
+  "customer_id": "C0298",
+  "created": "2026-08-06",
+  "category": "branch service",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00231",
+  "customer_id": "C0299",
+  "created": "2026-11-21",
+  "category": "fee dispute",
+  "status": "open"
+ },
+ {
+  "ticket_id": "T00232",
+  "customer_id": "C0299",
+  "created": "2026-11-08",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00233",
+  "customer_id": "C0299",
+  "created": "2026-09-24",
+  "category": "fee dispute",
+  "status": "resolved"
+ },
+ {
+  "ticket_id": "T00234",
+  "customer_id": "C0300",
+  "created": "2026-08-16",
+  "category": "account closure enquiry",
+  "status": "resolved"
+ }
+]

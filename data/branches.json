@@ -1,0 +1,107 @@
+[
+ {
+  "branch_id": "B01",
+  "city": "Atlanta",
+  "name": "Northwind Atlanta Central",
+  "manager": "Mateo Murphy",
+  "phone": "555-0158"
+ },
+ {
+  "branch_id": "B01",
+  "city": "Atlanta",
+  "name": "Northwind Atlanta Riverside",
+  "manager": "Ava Kim",
+  "phone": "555-0115"
+ },
+ {
+  "branch_id": "B02",
+  "city": "Austin",
+  "name": "Northwind Austin Central",
+  "manager": "Emma Smith",
+  "phone": "555-0141"
+ },
+ {
+  "branch_id": "B03",
+  "city": "Boston",
+  "name": "Northwind Boston Central",
+  "manager": "Kenji Novak",
+  "phone": "555-0136"
+ },
+ {
+  "branch_id": "B03",
+  "city": "Boston",
+  "name": "Northwind Boston Riverside",
+  "manager": "Harper Johnson",
+  "phone": "555-0168"
+ },
+ {
+  "branch_id": "B04",
+  "city": "Chicago",
+  "name": "Northwind Chicago Central",
+  "manager": "Daniel Ahmed",
+  "phone": "555-0159"
+ },
+ {
+  "branch_id": "B05",
+  "city": "Columbus",
+  "name": "Northwind Columbus Central",
+  "manager": "Daniel Davies",
+  "phone": "555-0134"
+ },
+ {
+  "branch_id": "B05",
+  "city": "Columbus",
+  "name": "Northwind Columbus Riverside",
+  "manager": "Ivy Silva",
+  "phone": "555-0121"
+ },
+ {
+  "branch_id": "B06",
+  "city": "Denver",
+  "name": "Northwind Denver Central",
+  "manager": "Daniel Rossi",
+  "phone": "555-0112"
+ },
+ {
+  "branch_id": "B07",
+  "city": "Miami",
+  "name": "Northwind Miami Central",
+  "manager": "Hannah Brown",
+  "phone": "555-0176"
+ },
+ {
+  "branch_id": "B07",
+  "city": "Miami",
+  "name": "Northwind Miami Riverside",
+  "manager": "Ethan Taylor",
+  "phone": "555-0158"
+ },
+ {
+  "branch_id": "B08",
+  "city": "Phoenix",
+  "name": "Northwind Phoenix Central",
+  "manager": "Diego Patel",
+  "phone": "555-0194"
+ },
+ {
+  "branch_id": "B09",
+  "city": "Portland",
+  "name": "Northwind Portland Central",
+  "manager": "Isabella Patel",
+  "phone": "555-0118"
+ },
+ {
+  "branch_id": "B09",
+  "city": "Portland",
+  "name": "Northwind Portland Riverside",
+  "manager": "Harper Sato",
+  "phone": "555-0158"
+ },
+ {
+  "branch_id": "B10",
+  "city": "Seattle",
+  "name": "Northwind Seattle Central",
+  "manager": "Noah Garcia",
+  "phone": "555-0153"
+ }
+]

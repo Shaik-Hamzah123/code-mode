@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# run output (keep the folder)
+results/*
+!results/.gitkeep
+
+.DS_Store

@@ -1,0 +1,749 @@
+[
+ {
+  "deposit_id": "D00001",
+  "customer_id": "C0002",
+  "principal": 129300.0,
+  "rate_pct": 4.98,
+  "term_months": 12,
+  "start_date": "2025-03-28",
+  "maturity_date": "2026-03-23"
+ },
+ {
+  "deposit_id": "D00002",
+  "customer_id": "C0016",
+  "principal": 55500.0,
+  "rate_pct": 4.94,
+  "term_months": 36,
+  "start_date": "2025-07-17",
+  "maturity_date": "2028-07-01"
+ },
+ {
+  "deposit_id": "D00003",
+  "customer_id": "C0017",
+  "principal": 66800.0,
+  "rate_pct": 3.44,
+  "term_months": 36,
+  "start_date": "2026-07-22",
+  "maturity_date": "2029-07-06"
+ },
+ {
+  "deposit_id": "D00004",
+  "customer_id": "C0023",
+  "principal": 144700.0,
+  "rate_pct": 4.92,
+  "term_months": 24,
+  "start_date": "2025-09-10",
+  "maturity_date": "2027-08-31"
+ },
+ {
+  "deposit_id": "D00005",
+  "customer_id": "C0027",
+  "principal": 62600.0,
+  "rate_pct": 3.41,
+  "term_months": 24,
+  "start_date": "2026-08-16",
+  "maturity_date": "2028-08-05"
+ },
+ {
+  "deposit_id": "D00006",
+  "customer_id": "C0031",
+  "principal": 71200.0,
+  "rate_pct": 4.85,
+  "term_months": 12,
+  "start_date": "2025-12-03",
+  "maturity_date": "2026-11-28"
+ },
+ {
+  "deposit_id": "D00007",
+  "customer_id": "C0034",
+  "principal": 43300.0,
+  "rate_pct": 4.78,
+  "term_months": 6,
+  "start_date": "2025-04-16",
+  "maturity_date": "2025-10-13"
+ },
+ {
+  "deposit_id": "D00008",
+  "customer_id": "C0036",
+  "principal": 21400.0,
+  "rate_pct": 4.67,
+  "term_months": 36,
+  "start_date": "2025-03-24",
+  "maturity_date": "2028-03-08"
+ },
+ {
+  "deposit_id": "D00009",
+  "customer_id": "C0039",
+  "principal": 25700.0,
+  "rate_pct": 3.84,
+  "term_months": 36,
+  "start_date": "2026-07-09",
+  "maturity_date": "2029-06-23"
+ },
+ {
+  "deposit_id": "D00010",
+  "customer_id": "C0040",
+  "principal": 22700.0,
+  "rate_pct": 4.03,
+  "term_months": 24,
+  "start_date": "2025-11-23",
+  "maturity_date": "2027-11-13"
+ },
+ {
+  "deposit_id": "D00011",
+  "customer_id": "C0043",
+  "principal": 62600.0,
+  "rate_pct": 4.77,
+  "term_months": 6,
+  "start_date": "2025-03-08",
+  "maturity_date": "2025-09-04"
+ },
+ {
+  "deposit_id": "D00012",
+  "customer_id": "C0046",
+  "principal": 19600.0,
+  "rate_pct": 4.01,
+  "term_months": 24,
+  "start_date": "2025-07-06",
+  "maturity_date": "2027-06-26"
+ },
+ {
+  "deposit_id": "D00013",
+  "customer_id": "C0048",
+  "principal": 69200.0,
+  "rate_pct": 3.5,
+  "term_months": 36,
+  "start_date": "2025-11-29",
+  "maturity_date": "2028-11-13"
+ },
+ {
+  "deposit_id": "D00014",
+  "customer_id": "C0052",
+  "principal": 24300.0,
+  "rate_pct": 3.89,
+  "term_months": 12,
+  "start_date": "2025-12-24",
+  "maturity_date": "2026-12-19"
+ },
+ {
+  "deposit_id": "D00015",
+  "customer_id": "C0055",
+  "principal": 79500.0,
+  "rate_pct": 4.14,
+  "term_months": 36,
+  "start_date": "2026-07-22",
+  "maturity_date": "2029-07-06"
+ },
+ {
+  "deposit_id": "D00016",
+  "customer_id": "C0065",
+  "principal": 72600.0,
+  "rate_pct": 3.43,
+  "term_months": 36,
+  "start_date": "2025-03-29",
+  "maturity_date": "2028-03-13"
+ },
+ {
+  "deposit_id": "D00017",
+  "customer_id": "C0072",
+  "principal": 170300.0,
+  "rate_pct": 3.35,
+  "term_months": 36,
+  "start_date": "2025-05-01",
+  "maturity_date": "2028-04-15"
+ },
+ {
+  "deposit_id": "D00018",
+  "customer_id": "C0074",
+  "principal": 27900.0,
+  "rate_pct": 3.27,
+  "term_months": 12,
+  "start_date": "2025-10-21",
+  "maturity_date": "2026-10-16"
+ },
+ {
+  "deposit_id": "D00019",
+  "customer_id": "C0076",
+  "principal": 63700.0,
+  "rate_pct": 4.19,
+  "term_months": 36,
+  "start_date": "2025-04-11",
+  "maturity_date": "2028-03-26"
+ },
+ {
+  "deposit_id": "D00020",
+  "customer_id": "C0080",
+  "principal": 74800.0,
+  "rate_pct": 3.69,
+  "term_months": 6,
+  "start_date": "2026-06-09",
+  "maturity_date": "2026-12-06"
+ },
+ {
+  "deposit_id": "D00021",
+  "customer_id": "C0084",
+  "principal": 128700.0,
+  "rate_pct": 4.75,
+  "term_months": 24,
+  "start_date": "2025-01-17",
+  "maturity_date": "2027-01-07"
+ },
+ {
+  "deposit_id": "D00022",
+  "customer_id": "C0093",
+  "principal": 37600.0,
+  "rate_pct": 3.8,
+  "term_months": 12,
+  "start_date": "2025-11-17",
+  "maturity_date": "2026-11-12"
+ },
+ {
+  "deposit_id": "D00023",
+  "customer_id": "C0101",
+  "principal": 47800.0,
+  "rate_pct": 3.72,
+  "term_months": 6,
+  "start_date": "2026-01-11",
+  "maturity_date": "2026-07-10"
+ },
+ {
+  "deposit_id": "D00024",
+  "customer_id": "C0102",
+  "principal": 39300.0,
+  "rate_pct": 4.35,
+  "term_months": 36,
+  "start_date": "2025-04-08",
+  "maturity_date": "2028-03-23"
+ },
+ {
+  "deposit_id": "D00025",
+  "customer_id": "C0103",
+  "principal": 27300.0,
+  "rate_pct": 4.72,
+  "term_months": 6,
+  "start_date": "2026-06-12",
+  "maturity_date": "2026-12-09"
+ },
+ {
+  "deposit_id": "D00026",
+  "customer_id": "C0104",
+  "principal": 34300.0,
+  "rate_pct": 3.45,
+  "term_months": 24,
+  "start_date": "2025-01-16",
+  "maturity_date": "2027-01-06"
+ },
+ {
+  "deposit_id": "D00027",
+  "customer_id": "C0107",
+  "principal": 92000.0,
+  "rate_pct": 4.09,
+  "term_months": 12,
+  "start_date": "2025-05-21",
+  "maturity_date": "2026-05-16"
+ },
+ {
+  "deposit_id": "D00028",
+  "customer_id": "C0108",
+  "principal": 75400.0,
+  "rate_pct": 4.55,
+  "term_months": 6,
+  "start_date": "2025-07-15",
+  "maturity_date": "2026-01-11"
+ },
+ {
+  "deposit_id": "D00029",
+  "customer_id": "C0114",
+  "principal": 153100.0,
+  "rate_pct": 3.27,
+  "term_months": 6,
+  "start_date": "2026-06-25",
+  "maturity_date": "2026-12-22"
+ },
+ {
+  "deposit_id": "D00030",
+  "customer_id": "C0118",
+  "principal": 76200.0,
+  "rate_pct": 5.23,
+  "term_months": 6,
+  "start_date": "2026-05-17",
+  "maturity_date": "2026-11-13"
+ },
+ {
+  "deposit_id": "D00031",
+  "customer_id": "C0120",
+  "principal": 9300.0,
+  "rate_pct": 3.92,
+  "term_months": 12,
+  "start_date": "2025-09-16",
+  "maturity_date": "2026-09-11"
+ },
+ {
+  "deposit_id": "D00032",
+  "customer_id": "C0123",
+  "principal": 22100.0,
+  "rate_pct": 3.87,
+  "term_months": 36,
+  "start_date": "2025-12-26",
+  "maturity_date": "2028-12-10"
+ },
+ {
+  "deposit_id": "D00033",
+  "customer_id": "C0124",
+  "principal": 35300.0,
+  "rate_pct": 3.23,
+  "term_months": 12,
+  "start_date": "2026-08-14",
+  "maturity_date": "2027-08-09"
+ },
+ {
+  "deposit_id": "D00034",
+  "customer_id": "C0125",
+  "principal": 32600.0,
+  "rate_pct": 4.71,
+  "term_months": 12,
+  "start_date": "2025-06-20",
+  "maturity_date": "2026-06-15"
+ },
+ {
+  "deposit_id": "D00035",
+  "customer_id": "C0127",
+  "principal": 87800.0,
+  "rate_pct": 4.01,
+  "term_months": 12,
+  "start_date": "2026-07-01",
+  "maturity_date": "2027-06-26"
+ },
+ {
+  "deposit_id": "D00036",
+  "customer_id": "C0130",
+  "principal": 59200.0,
+  "rate_pct": 3.93,
+  "term_months": 36,
+  "start_date": "2025-06-28",
+  "maturity_date": "2028-06-12"
+ },
+ {
+  "deposit_id": "D00037",
+  "customer_id": "C0132",
+  "principal": 35500.0,
+  "rate_pct": 3.29,
+  "term_months": 6,
+  "start_date": "2026-04-08",
+  "maturity_date": "2026-10-05"
+ },
+ {
+  "deposit_id": "D00038",
+  "customer_id": "C0136",
+  "principal": 58200.0,
+  "rate_pct": 3.79,
+  "term_months": 36,
+  "start_date": "2025-12-29",
+  "maturity_date": "2028-12-13"
+ },
+ {
+  "deposit_id": "D00039",
+  "customer_id": "C0141",
+  "principal": 29900.0,
+  "rate_pct": 3.68,
+  "term_months": 36,
+  "start_date": "2026-09-07",
+  "maturity_date": "2029-08-22"
+ },
+ {
+  "deposit_id": "D00040",
+  "customer_id": "C0145",
+  "principal": 29500.0,
+  "rate_pct": 4.98,
+  "term_months": 24,
+  "start_date": "2026-09-07",
+  "maturity_date": "2028-08-27"
+ },
+ {
+  "deposit_id": "D00041",
+  "customer_id": "C0146",
+  "principal": 42800.0,
+  "rate_pct": 4.32,
+  "term_months": 24,
+  "start_date": "2025-07-08",
+  "maturity_date": "2027-06-28"
+ },
+ {
+  "deposit_id": "D00042",
+  "customer_id": "C0147",
+  "principal": 132900.0,
+  "rate_pct": 3.84,
+  "term_months": 24,
+  "start_date": "2025-02-20",
+  "maturity_date": "2027-02-10"
+ },
+ {
+  "deposit_id": "D00043",
+  "customer_id": "C0149",
+  "principal": 146200.0,
+  "rate_pct": 4.1,
+  "term_months": 12,
+  "start_date": "2025-12-31",
+  "maturity_date": "2026-12-26"
+ },
+ {
+  "deposit_id": "D00044",
+  "customer_id": "C0152",
+  "principal": 55200.0,
+  "rate_pct": 4.64,
+  "term_months": 24,
+  "start_date": "2025-04-24",
+  "maturity_date": "2027-04-14"
+ },
+ {
+  "deposit_id": "D00045",
+  "customer_id": "C0155",
+  "principal": 63500.0,
+  "rate_pct": 4.5,
+  "term_months": 6,
+  "start_date": "2025-06-18",
+  "maturity_date": "2025-12-15"
+ },
+ {
+  "deposit_id": "D00046",
+  "customer_id": "C0167",
+  "principal": 84000.0,
+  "rate_pct": 4.32,
+  "term_months": 36,
+  "start_date": "2026-06-29",
+  "maturity_date": "2029-06-13"
+ },
+ {
+  "deposit_id": "D00047",
+  "customer_id": "C0174",
+  "principal": 27200.0,
+  "rate_pct": 4.14,
+  "term_months": 24,
+  "start_date": "2025-11-26",
+  "maturity_date": "2027-11-16"
+ },
+ {
+  "deposit_id": "D00048",
+  "customer_id": "C0175",
+  "principal": 97200.0,
+  "rate_pct": 3.35,
+  "term_months": 36,
+  "start_date": "2026-11-12",
+  "maturity_date": "2029-10-27"
+ },
+ {
+  "deposit_id": "D00049",
+  "customer_id": "C0178",
+  "principal": 52800.0,
+  "rate_pct": 3.86,
+  "term_months": 24,
+  "start_date": "2026-03-02",
+  "maturity_date": "2028-02-20"
+ },
+ {
+  "deposit_id": "D00050",
+  "customer_id": "C0180",
+  "principal": 20000.0,
+  "rate_pct": 5.25,
+  "term_months": 24,
+  "start_date": "2025-12-15",
+  "maturity_date": "2027-12-05"
+ },
+ {
+  "deposit_id": "D00051",
+  "customer_id": "C0184",
+  "principal": 44100.0,
+  "rate_pct": 5.06,
+  "term_months": 36,
+  "start_date": "2025-04-01",
+  "maturity_date": "2028-03-16"
+ },
+ {
+  "deposit_id": "D00052",
+  "customer_id": "C0185",
+  "principal": 31100.0,
+  "rate_pct": 5.19,
+  "term_months": 24,
+  "start_date": "2025-10-31",
+  "maturity_date": "2027-10-21"
+ },
+ {
+  "deposit_id": "D00053",
+  "customer_id": "C0187",
+  "principal": 27800.0,
+  "rate_pct": 4.54,
+  "term_months": 12,
+  "start_date": "2025-06-28",
+  "maturity_date": "2026-06-23"
+ },
+ {
+  "deposit_id": "D00054",
+  "customer_id": "C0189",
+  "principal": 30000.0,
+  "rate_pct": 4.94,
+  "term_months": 24,
+  "start_date": "2025-06-14",
+  "maturity_date": "2027-06-04"
+ },
+ {
+  "deposit_id": "D00055",
+  "customer_id": "C0191",
+  "principal": 176900.0,
+  "rate_pct": 4.45,
+  "term_months": 6,
+  "start_date": "2026-10-01",
+  "maturity_date": "2027-03-30"
+ },
+ {
+  "deposit_id": "D00056",
+  "customer_id": "C0204",
+  "principal": 45800.0,
+  "rate_pct": 3.61,
+  "term_months": 6,
+  "start_date": "2025-10-27",
+  "maturity_date": "2026-04-25"
+ },
+ {
+  "deposit_id": "D00057",
+  "customer_id": "C0206",
+  "principal": 65400.0,
+  "rate_pct": 3.83,
+  "term_months": 24,
+  "start_date": "2026-10-24",
+  "maturity_date": "2028-10-13"
+ },
+ {
+  "deposit_id": "D00058",
+  "customer_id": "C0207",
+  "principal": 58500.0,
+  "rate_pct": 4.21,
+  "term_months": 24,
+  "start_date": "2025-12-17",
+  "maturity_date": "2027-12-07"
+ },
+ {
+  "deposit_id": "D00059",
+  "customer_id": "C0208",
+  "principal": 83000.0,
+  "rate_pct": 4.2,
+  "term_months": 6,
+  "start_date": "2025-02-07",
+  "maturity_date": "2025-08-06"
+ },
+ {
+  "deposit_id": "D00060",
+  "customer_id": "C0209",
+  "principal": 110100.0,
+  "rate_pct": 3.52,
+  "term_months": 36,
+  "start_date": "2026-01-01",
+  "maturity_date": "2028-12-16"
+ },
+ {
+  "deposit_id": "D00061",
+  "customer_id": "C0211",
+  "principal": 64400.0,
+  "rate_pct": 5.06,
+  "term_months": 24,
+  "start_date": "2026-07-13",
+  "maturity_date": "2028-07-02"
+ },
+ {
+  "deposit_id": "D00062",
+  "customer_id": "C0214",
+  "principal": 79400.0,
+  "rate_pct": 5.16,
+  "term_months": 24,
+  "start_date": "2026-05-28",
+  "maturity_date": "2028-05-17"
+ },
+ {
+  "deposit_id": "D00063",
+  "customer_id": "C0223",
+  "principal": 73900.0,
+  "rate_pct": 4.28,
+  "term_months": 6,
+  "start_date": "2026-10-07",
+  "maturity_date": "2027-04-05"
+ },
+ {
+  "deposit_id": "D00064",
+  "customer_id": "C0230",
+  "principal": 54000.0,
+  "rate_pct": 4.61,
+  "term_months": 6,
+  "start_date": "2026-10-07",
+  "maturity_date": "2027-04-05"
+ },
+ {
+  "deposit_id": "D00065",
+  "customer_id": "C0234",
+  "principal": 74600.0,
+  "rate_pct": 4.27,
+  "term_months": 12,
+  "start_date": "2025-03-24",
+  "maturity_date": "2026-03-19"
+ },
+ {
+  "deposit_id": "D00066",
+  "customer_id": "C0237",
+  "principal": 92600.0,
+  "rate_pct": 3.56,
+  "term_months": 24,
+  "start_date": "2025-07-20",
+  "maturity_date": "2027-07-10"
+ },
+ {
+  "deposit_id": "D00067",
+  "customer_id": "C0238",
+  "principal": 9200.0,
+  "rate_pct": 4.89,
+  "term_months": 24,
+  "start_date": "2025-01-16",
+  "maturity_date": "2027-01-06"
+ },
+ {
+  "deposit_id": "D00068",
+  "customer_id": "C0241",
+  "principal": 55600.0,
+  "rate_pct": 5.06,
+  "term_months": 12,
+  "start_date": "2026-01-21",
+  "maturity_date": "2027-01-16"
+ },
+ {
+  "deposit_id": "D00069",
+  "customer_id": "C0246",
+  "principal": 14000.0,
+  "rate_pct": 5.22,
+  "term_months": 24,
+  "start_date": "2025-01-19",
+  "maturity_date": "2027-01-09"
+ },
+ {
+  "deposit_id": "D00070",
+  "customer_id": "C0247",
+  "principal": 43400.0,
+  "rate_pct": 4.5,
+  "term_months": 12,
+  "start_date": "2025-12-15",
+  "maturity_date": "2026-12-10"
+ },
+ {
+  "deposit_id": "D00071",
+  "customer_id": "C0254",
+  "principal": 61800.0,
+  "rate_pct": 3.43,
+  "term_months": 24,
+  "start_date": "2025-11-12",
+  "maturity_date": "2027-11-02"
+ },
+ {
+  "deposit_id": "D00072",
+  "customer_id": "C0259",
+  "principal": 59100.0,
+  "rate_pct": 4.22,
+  "term_months": 24,
+  "start_date": "2025-01-28",
+  "maturity_date": "2027-01-18"
+ },
+ {
+  "deposit_id": "D00073",
+  "customer_id": "C0260",
+  "principal": 14600.0,
+  "rate_pct": 3.25,
+  "term_months": 36,
+  "start_date": "2025-05-09",
+  "maturity_date": "2028-04-23"
+ },
+ {
+  "deposit_id": "D00074",
+  "customer_id": "C0262",
+  "principal": 26400.0,
+  "rate_pct": 3.8,
+  "term_months": 12,
+  "start_date": "2025-12-01",
+  "maturity_date": "2026-11-26"
+ },
+ {
+  "deposit_id": "D00075",
+  "customer_id": "C0265",
+  "principal": 103600.0,
+  "rate_pct": 3.24,
+  "term_months": 12,
+  "start_date": "2025-01-06",
+  "maturity_date": "2026-01-01"
+ },
+ {
+  "deposit_id": "D00076",
+  "customer_id": "C0266",
+  "principal": 45700.0,
+  "rate_pct": 5.34,
+  "term_months": 36,
+  "start_date": "2025-01-24",
+  "maturity_date": "2028-01-09"
+ },
+ {
+  "deposit_id": "D00077",
+  "customer_id": "C0271",
+  "principal": 87900.0,
+  "rate_pct": 3.98,
+  "term_months": 24,
+  "start_date": "2026-10-28",
+  "maturity_date": "2028-10-17"
+ },
+ {
+  "deposit_id": "D00078",
+  "customer_id": "C0273",
+  "principal": 101200.0,
+  "rate_pct": 3.68,
+  "term_months": 12,
+  "start_date": "2026-08-24",
+  "maturity_date": "2027-08-19"
+ },
+ {
+  "deposit_id": "D00079",
+  "customer_id": "C0276",
+  "principal": 71100.0,
+  "rate_pct": 4.29,
+  "term_months": 36,
+  "start_date": "2025-05-30",
+  "maturity_date": "2028-05-14"
+ },
+ {
+  "deposit_id": "D00080",
+  "customer_id": "C0289",
+  "principal": 79100.0,
+  "rate_pct": 4.65,
+  "term_months": 24,
+  "start_date": "2026-08-26",
+  "maturity_date": "2028-08-15"
+ },
+ {
+  "deposit_id": "D00081",
+  "customer_id": "C0290",
+  "principal": 17400.0,
+  "rate_pct": 4.18,
+  "term_months": 12,
+  "start_date": "2026-07-18",
+  "maturity_date": "2027-07-13"
+ },
+ {
+  "deposit_id": "D00082",
+  "customer_id": "C0297",
+  "principal": 44600.0,
+  "rate_pct": 4.67,
+  "term_months": 36,
+  "start_date": "2025-10-16",
+  "maturity_date": "2028-09-30"
+ },
+ {
+  "deposit_id": "D00083",
+  "customer_id": "C0299",
+  "principal": 41400.0,
+  "rate_pct": 3.49,
+  "term_months": 36,
+  "start_date": "2025-11-27",
+  "maturity_date": "2028-11-11"
+ }
+]

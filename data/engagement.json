@@ -1,0 +1,1802 @@
+[
+ {
+  "customer_id": "C0001",
+  "logins_last_30d": 19,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0002",
+  "logins_last_30d": 11,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0003",
+  "logins_last_30d": 19,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0004",
+  "logins_last_30d": 20,
+  "days_since_last_login": 18,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0005",
+  "logins_last_30d": 7,
+  "days_since_last_login": 16,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0006",
+  "logins_last_30d": 21,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0007",
+  "logins_last_30d": 22,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0008",
+  "logins_last_30d": 20,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0009",
+  "logins_last_30d": 15,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0010",
+  "logins_last_30d": 17,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0011",
+  "logins_last_30d": 15,
+  "days_since_last_login": 17,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0012",
+  "logins_last_30d": 11,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0013",
+  "logins_last_30d": 0,
+  "days_since_last_login": 30,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0014",
+  "logins_last_30d": 16,
+  "days_since_last_login": 20,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0015",
+  "logins_last_30d": 12,
+  "days_since_last_login": 29,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0016",
+  "logins_last_30d": 22,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0017",
+  "logins_last_30d": 11,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0018",
+  "logins_last_30d": 20,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0019",
+  "logins_last_30d": 22,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0020",
+  "logins_last_30d": 23,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0021",
+  "logins_last_30d": 25,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0022",
+  "logins_last_30d": 8,
+  "days_since_last_login": 23,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0023",
+  "logins_last_30d": 19,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0024",
+  "logins_last_30d": 4,
+  "days_since_last_login": 22,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0025",
+  "logins_last_30d": 16,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0026",
+  "logins_last_30d": 15,
+  "days_since_last_login": 15,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0027",
+  "logins_last_30d": 6,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0028",
+  "logins_last_30d": 22,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0029",
+  "logins_last_30d": 30,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0030",
+  "logins_last_30d": 18,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0031",
+  "logins_last_30d": 2,
+  "days_since_last_login": 21,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0032",
+  "logins_last_30d": 16,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0033",
+  "logins_last_30d": 15,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0034",
+  "logins_last_30d": 16,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0035",
+  "logins_last_30d": 18,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0036",
+  "logins_last_30d": 26,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0037",
+  "logins_last_30d": 24,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0038",
+  "logins_last_30d": 10,
+  "days_since_last_login": 22,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0039",
+  "logins_last_30d": 9,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0040",
+  "logins_last_30d": 22,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0041",
+  "logins_last_30d": 9,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0042",
+  "logins_last_30d": 18,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0043",
+  "logins_last_30d": 20,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0044",
+  "logins_last_30d": 19,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0045",
+  "logins_last_30d": 12,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0046",
+  "logins_last_30d": 27,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0047",
+  "logins_last_30d": 8,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0048",
+  "logins_last_30d": 16,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0049",
+  "logins_last_30d": 22,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0050",
+  "logins_last_30d": 21,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0051",
+  "logins_last_30d": 31,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0052",
+  "logins_last_30d": 20,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0053",
+  "logins_last_30d": 24,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0054",
+  "logins_last_30d": 4,
+  "days_since_last_login": 27,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0055",
+  "logins_last_30d": 18,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0056",
+  "logins_last_30d": 18,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0057",
+  "logins_last_30d": 20,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0058",
+  "logins_last_30d": 23,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0059",
+  "logins_last_30d": 19,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0060",
+  "logins_last_30d": 18,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0061",
+  "logins_last_30d": 21,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0062",
+  "logins_last_30d": 25,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0063",
+  "logins_last_30d": 13,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0064",
+  "logins_last_30d": 23,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0065",
+  "logins_last_30d": 12,
+  "days_since_last_login": 19,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0066",
+  "logins_last_30d": 24,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0067",
+  "logins_last_30d": 23,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0068",
+  "logins_last_30d": 18,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0069",
+  "logins_last_30d": 15,
+  "days_since_last_login": 17,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0070",
+  "logins_last_30d": 16,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0071",
+  "logins_last_30d": 23,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0072",
+  "logins_last_30d": 19,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0073",
+  "logins_last_30d": 23,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0074",
+  "logins_last_30d": 22,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0075",
+  "logins_last_30d": 12,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0076",
+  "logins_last_30d": 17,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0077",
+  "logins_last_30d": 12,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0078",
+  "logins_last_30d": 16,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0079",
+  "logins_last_30d": 16,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0080",
+  "logins_last_30d": 31,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0081",
+  "logins_last_30d": 16,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0082",
+  "logins_last_30d": 21,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0083",
+  "logins_last_30d": 27,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0084",
+  "logins_last_30d": 28,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0085",
+  "logins_last_30d": 16,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0086",
+  "logins_last_30d": 25,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0087",
+  "logins_last_30d": 24,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0088",
+  "logins_last_30d": 18,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0089",
+  "logins_last_30d": 20,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0090",
+  "logins_last_30d": 18,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0091",
+  "logins_last_30d": 18,
+  "days_since_last_login": 16,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0092",
+  "logins_last_30d": 0,
+  "days_since_last_login": 23,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0093",
+  "logins_last_30d": 15,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0094",
+  "logins_last_30d": 21,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0095",
+  "logins_last_30d": 11,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0096",
+  "logins_last_30d": 16,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0097",
+  "logins_last_30d": 23,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0098",
+  "logins_last_30d": 21,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0099",
+  "logins_last_30d": 31,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0100",
+  "logins_last_30d": 22,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0101",
+  "logins_last_30d": 19,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0102",
+  "logins_last_30d": 19,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0103",
+  "logins_last_30d": 16,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0104",
+  "logins_last_30d": 25,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0105",
+  "logins_last_30d": 20,
+  "days_since_last_login": 15,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0106",
+  "logins_last_30d": 26,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0107",
+  "logins_last_30d": 24,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0108",
+  "logins_last_30d": 23,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0109",
+  "logins_last_30d": 24,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0110",
+  "logins_last_30d": 9,
+  "days_since_last_login": 25,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0111",
+  "logins_last_30d": 13,
+  "days_since_last_login": 15,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0112",
+  "logins_last_30d": 19,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0113",
+  "logins_last_30d": 14,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0114",
+  "logins_last_30d": 16,
+  "days_since_last_login": 15,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0115",
+  "logins_last_30d": 29,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0116",
+  "logins_last_30d": 22,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0117",
+  "logins_last_30d": 23,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0118",
+  "logins_last_30d": 23,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0119",
+  "logins_last_30d": 25,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0120",
+  "logins_last_30d": 14,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0121",
+  "logins_last_30d": 12,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0122",
+  "logins_last_30d": 21,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0123",
+  "logins_last_30d": 29,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0124",
+  "logins_last_30d": 20,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0125",
+  "logins_last_30d": 20,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0126",
+  "logins_last_30d": 23,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0127",
+  "logins_last_30d": 8,
+  "days_since_last_login": 24,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0128",
+  "logins_last_30d": 17,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0129",
+  "logins_last_30d": 16,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0130",
+  "logins_last_30d": 17,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0131",
+  "logins_last_30d": 9,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0132",
+  "logins_last_30d": 17,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0133",
+  "logins_last_30d": 26,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0134",
+  "logins_last_30d": 23,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0135",
+  "logins_last_30d": 20,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0136",
+  "logins_last_30d": 19,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0137",
+  "logins_last_30d": 15,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0138",
+  "logins_last_30d": 23,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0139",
+  "logins_last_30d": 21,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0140",
+  "logins_last_30d": 21,
+  "days_since_last_login": 24,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0141",
+  "logins_last_30d": 16,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0142",
+  "logins_last_30d": 18,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0143",
+  "logins_last_30d": 21,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0144",
+  "logins_last_30d": 6,
+  "days_since_last_login": 19,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0145",
+  "logins_last_30d": 11,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0146",
+  "logins_last_30d": 11,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0147",
+  "logins_last_30d": 19,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0148",
+  "logins_last_30d": 14,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0149",
+  "logins_last_30d": 25,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0150",
+  "logins_last_30d": 15,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0151",
+  "logins_last_30d": 21,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0152",
+  "logins_last_30d": 18,
+  "days_since_last_login": 15,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0153",
+  "logins_last_30d": 21,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0154",
+  "logins_last_30d": 18,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0155",
+  "logins_last_30d": 27,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0156",
+  "logins_last_30d": 21,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0157",
+  "logins_last_30d": 26,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0158",
+  "logins_last_30d": 7,
+  "days_since_last_login": 28,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0159",
+  "logins_last_30d": 14,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0160",
+  "logins_last_30d": 27,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0161",
+  "logins_last_30d": 16,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0162",
+  "logins_last_30d": 24,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0163",
+  "logins_last_30d": 23,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0164",
+  "logins_last_30d": 12,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0165",
+  "logins_last_30d": 23,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0166",
+  "logins_last_30d": 6,
+  "days_since_last_login": 17,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0167",
+  "logins_last_30d": 12,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0168",
+  "logins_last_30d": 20,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0169",
+  "logins_last_30d": 21,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0170",
+  "logins_last_30d": 23,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0171",
+  "logins_last_30d": 24,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0172",
+  "logins_last_30d": 17,
+  "days_since_last_login": 16,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0173",
+  "logins_last_30d": 22,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0174",
+  "logins_last_30d": 15,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0175",
+  "logins_last_30d": 24,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0176",
+  "logins_last_30d": 17,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0177",
+  "logins_last_30d": 22,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0178",
+  "logins_last_30d": 25,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0179",
+  "logins_last_30d": 12,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0180",
+  "logins_last_30d": 17,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0181",
+  "logins_last_30d": 18,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0182",
+  "logins_last_30d": 16,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0183",
+  "logins_last_30d": 19,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0184",
+  "logins_last_30d": 16,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0185",
+  "logins_last_30d": 15,
+  "days_since_last_login": 25,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0186",
+  "logins_last_30d": 30,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0187",
+  "logins_last_30d": 14,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0188",
+  "logins_last_30d": 21,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0189",
+  "logins_last_30d": 16,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0190",
+  "logins_last_30d": 21,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0191",
+  "logins_last_30d": 25,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0192",
+  "logins_last_30d": 20,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0193",
+  "logins_last_30d": 11,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0194",
+  "logins_last_30d": 4,
+  "days_since_last_login": 30,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0195",
+  "logins_last_30d": 13,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0196",
+  "logins_last_30d": 17,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0197",
+  "logins_last_30d": 18,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0198",
+  "logins_last_30d": 23,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0199",
+  "logins_last_30d": 27,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0200",
+  "logins_last_30d": 8,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0201",
+  "logins_last_30d": 19,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0202",
+  "logins_last_30d": 31,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0203",
+  "logins_last_30d": 16,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0204",
+  "logins_last_30d": 31,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0205",
+  "logins_last_30d": 24,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0206",
+  "logins_last_30d": 26,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0207",
+  "logins_last_30d": 30,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0208",
+  "logins_last_30d": 18,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0209",
+  "logins_last_30d": 14,
+  "days_since_last_login": 16,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0210",
+  "logins_last_30d": 21,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0211",
+  "logins_last_30d": 14,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0212",
+  "logins_last_30d": 19,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0213",
+  "logins_last_30d": 13,
+  "days_since_last_login": 15,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0214",
+  "logins_last_30d": 15,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0215",
+  "logins_last_30d": 23,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0216",
+  "logins_last_30d": 20,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0217",
+  "logins_last_30d": 15,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0218",
+  "logins_last_30d": 18,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0219",
+  "logins_last_30d": 17,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0220",
+  "logins_last_30d": 24,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0221",
+  "logins_last_30d": 10,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0222",
+  "logins_last_30d": 23,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0223",
+  "logins_last_30d": 16,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0224",
+  "logins_last_30d": 16,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0225",
+  "logins_last_30d": 29,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0226",
+  "logins_last_30d": 22,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0227",
+  "logins_last_30d": 16,
+  "days_since_last_login": 20,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0228",
+  "logins_last_30d": 19,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0229",
+  "logins_last_30d": 9,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0230",
+  "logins_last_30d": 12,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0231",
+  "logins_last_30d": 17,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0232",
+  "logins_last_30d": 13,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0233",
+  "logins_last_30d": 21,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0234",
+  "logins_last_30d": 17,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0235",
+  "logins_last_30d": 18,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0236",
+  "logins_last_30d": 9,
+  "days_since_last_login": 21,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0237",
+  "logins_last_30d": 23,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0238",
+  "logins_last_30d": 14,
+  "days_since_last_login": 16,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0239",
+  "logins_last_30d": 15,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0240",
+  "logins_last_30d": 16,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0241",
+  "logins_last_30d": 6,
+  "days_since_last_login": 22,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0242",
+  "logins_last_30d": 28,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0243",
+  "logins_last_30d": 20,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0244",
+  "logins_last_30d": 30,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0245",
+  "logins_last_30d": 23,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0246",
+  "logins_last_30d": 16,
+  "days_since_last_login": 16,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0247",
+  "logins_last_30d": 21,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0248",
+  "logins_last_30d": 21,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0249",
+  "logins_last_30d": 13,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0250",
+  "logins_last_30d": 13,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0251",
+  "logins_last_30d": 25,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0252",
+  "logins_last_30d": 15,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0253",
+  "logins_last_30d": 14,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0254",
+  "logins_last_30d": 3,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0255",
+  "logins_last_30d": 10,
+  "days_since_last_login": 22,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0256",
+  "logins_last_30d": 8,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0257",
+  "logins_last_30d": 8,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0258",
+  "logins_last_30d": 17,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0259",
+  "logins_last_30d": 23,
+  "days_since_last_login": 12,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0260",
+  "logins_last_30d": 9,
+  "days_since_last_login": 16,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0261",
+  "logins_last_30d": 9,
+  "days_since_last_login": 11,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0262",
+  "logins_last_30d": 11,
+  "days_since_last_login": 18,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0263",
+  "logins_last_30d": 16,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0264",
+  "logins_last_30d": 24,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0265",
+  "logins_last_30d": 27,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0266",
+  "logins_last_30d": 23,
+  "days_since_last_login": 4,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0267",
+  "logins_last_30d": 22,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0268",
+  "logins_last_30d": 18,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0269",
+  "logins_last_30d": 10,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0270",
+  "logins_last_30d": 25,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0271",
+  "logins_last_30d": 17,
+  "days_since_last_login": 5,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0272",
+  "logins_last_30d": 16,
+  "days_since_last_login": 10,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0273",
+  "logins_last_30d": 18,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0274",
+  "logins_last_30d": 20,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0275",
+  "logins_last_30d": 25,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0276",
+  "logins_last_30d": 16,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0277",
+  "logins_last_30d": 16,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0278",
+  "logins_last_30d": 22,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0279",
+  "logins_last_30d": 16,
+  "days_since_last_login": 2,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0280",
+  "logins_last_30d": 27,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0281",
+  "logins_last_30d": 30,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0282",
+  "logins_last_30d": 10,
+  "days_since_last_login": 14,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0283",
+  "logins_last_30d": 9,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0284",
+  "logins_last_30d": 18,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0285",
+  "logins_last_30d": 20,
+  "days_since_last_login": 7,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0286",
+  "logins_last_30d": 17,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0287",
+  "logins_last_30d": 16,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0288",
+  "logins_last_30d": 16,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0289",
+  "logins_last_30d": 17,
+  "days_since_last_login": 9,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0290",
+  "logins_last_30d": 20,
+  "days_since_last_login": 1,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0291",
+  "logins_last_30d": 28,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0292",
+  "logins_last_30d": 20,
+  "days_since_last_login": 3,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0293",
+  "logins_last_30d": 17,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0294",
+  "logins_last_30d": 3,
+  "days_since_last_login": 23,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0295",
+  "logins_last_30d": 8,
+  "days_since_last_login": 17,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0296",
+  "logins_last_30d": 16,
+  "days_since_last_login": 13,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0297",
+  "logins_last_30d": 17,
+  "days_since_last_login": 0,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0298",
+  "logins_last_30d": 25,
+  "days_since_last_login": 6,
+  "salary_credited_last_month": false
+ },
+ {
+  "customer_id": "C0299",
+  "logins_last_30d": 19,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ },
+ {
+  "customer_id": "C0300",
+  "logins_last_30d": 21,
+  "days_since_last_login": 8,
+  "salary_credited_last_month": true
+ }
+]
