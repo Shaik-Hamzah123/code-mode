@@ -12,7 +12,7 @@ All data is synthetic.
 
 ## Technical blog
 
-Read the write-up behind this project: **[TODO: add blog title](https://example.com/replace-with-your-blog-link)**
+Read the write-up behind this project: **[MCP Is Eating Your Context Window: A Hands-On Look at Code Mode](https://www.analyticsvidhya.com/blog/2026/12/mcp-code-mode-context-window/)**
 
 ## What is Code Mode?
 
